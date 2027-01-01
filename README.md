@@ -1,5 +1,7 @@
 <img src="banner.svg" width="100%" alt="Python Beginner" />
 
+<img src="banner.svg" width="100%" alt="Python Beginner" />
+
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=500&lines=Hi+there+%F0%9F%91%8B;I'm+a+Python+beginner;Learning+by+building+projects" alt="typing" />
